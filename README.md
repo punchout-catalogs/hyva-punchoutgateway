@@ -3,6 +3,8 @@
 
 ## Installation Via Composer
 
+Releases after 1.0.5 require PHP 8.2 to 8.5. Stores on older PHP versions stay on 1.0.5 or earlier.
+
 ```bash
 composer require punchout-catalogs/hyva-punchoutgateway
 php bin/magento module:enable Hyva_PunchoutGateway
