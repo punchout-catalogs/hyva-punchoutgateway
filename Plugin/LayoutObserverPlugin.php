@@ -41,7 +41,7 @@ class LayoutObserverPlugin
         );
         $additionalThemes = $this->utilsHelper->parseTextareaValues($additionalThemes);
 
-        $theme = $this->design->getDesignTheme()->getThemePath();
+        $theme = $this->design->getDesignTheme()->getThemePath() ?? '';
         
         if (!in_array($theme, $additionalThemes)) {
             if (
